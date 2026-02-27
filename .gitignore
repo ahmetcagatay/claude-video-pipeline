@@ -1,0 +1,16 @@
+# Project outputs
+*/input/
+*/output/
+*/assets/
+*/transcripts/
+
+# API keys
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+cost-log.md
